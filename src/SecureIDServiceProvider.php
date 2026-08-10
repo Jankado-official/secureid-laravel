@@ -15,8 +15,7 @@ class SecureIDServiceProvider extends ServiceProvider
             $config = $app->make('config')->get('secureid');
             return new SecureIDClient(
                 $config['api_key'],
-                $config['sandbox'],
-                $config['base_url']
+                $config['sandbox']
             );
         });
     }

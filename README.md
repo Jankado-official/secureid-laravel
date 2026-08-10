@@ -17,7 +17,6 @@ Add your variables to `.env`:
 ```env
 SECUREID_API_KEY=your_key
 SECUREID_SANDBOX=true
-SECUREID_BASE_URL=https://api.yourdomain.com/api/
 ```
 
 ## Usage

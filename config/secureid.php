@@ -21,14 +21,4 @@ return [
     |
     */
     'sandbox' => env('SECUREID_SANDBOX', true),
-    
-    /*
-    |--------------------------------------------------------------------------
-    | Base URL
-    |--------------------------------------------------------------------------
-    |
-    | The base URL of the SecureID API.
-    |
-    */
-    'base_url' => env('SECUREID_BASE_URL', 'https://api.yourdomain.com/api/'),
 ];
