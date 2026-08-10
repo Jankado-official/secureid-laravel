@@ -1,0 +1,32 @@
+{
+    "name": "jankado/secureid-laravel",
+    "description": "Laravel Wrapper for SecureID Verification API",
+    "type": "library",
+    "require": {
+        "php": ">=7.4",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "jankado/secureid-php": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jankado\\SecureID\\Laravel\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Jankado\\SecureID\\Laravel\\SecureIDServiceProvider"
+            ],
+            "aliases": {
+                "SecureID": "Jankado\\SecureID\\Laravel\\Facades\\SecureID"
+            }
+        }
+    },
+    "authors": [
+        {
+            "name": "Jankado",
+            "email": "hello@jankado.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}
